@@ -69,8 +69,9 @@ La descripcion completa de arquitectura, dependencias y flujos se encuentra en [
 - Anade modelos/servicios en `src/app/models` y `src/app/services` antes de tocar las paginas.
 - Incluye pruebas unitarias (`*.spec.ts`) cuando agregues logica de negocio o guards nuevos.
 
----
-
 
 [Ver demo](https://shoppifyui.vercel.app/home)
+
+---
+
 <img width="532" height="726" alt="{27572C51-6F56-4874-B9FA-CBD92D581F66}" src="https://github.com/user-attachments/assets/95c23e1d-f9ea-40bf-81e4-95c4de93d72f" />
